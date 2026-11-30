@@ -13,7 +13,7 @@
 | Проект | О чём | Статус |
 |---|---|---|
 | [Автоматизация продаж на маркетплейсах](https://github.com/happyman688/marketplace-automation-portfolio) | Три программы на Python: карточки Ozon, цены и остатки 50+ поставщиков, закупка. Презентация RU/EN | готово |
-| QA: тестовая документация | Баг-репорты, чек-листы, тест-кейсы | в работе |
+| [QA: тестовая документация](https://github.com/happyman688/qa-test-documentation) | Баг-репорты и шаблоны; далее чек-листы и тест-кейсы | в работе |
 | QA: API-тесты | Postman, затем автотесты на Python | запланировано |
 | QA: UI-автотесты | Python + pytest + Playwright, CI | запланировано |
 
@@ -42,7 +42,7 @@
 | Project | About | Status |
 |---|---|---|
 | [Marketplace sales automation](https://github.com/happyman688/marketplace-automation-portfolio) | Three Python tools: Ozon listings, supplier prices and stock for 50+ suppliers, restocking. Presentation RU/EN | done |
-| QA: test documentation | Bug reports, checklists, test cases | in progress |
+| [QA: test documentation](https://github.com/happyman688/qa-test-documentation) | Bug reports and templates; checklists and test cases next | in progress |
 | QA: API tests | Postman, then Python automation | planned |
 | QA: UI automation | Python + pytest + Playwright, CI | planned |
 
