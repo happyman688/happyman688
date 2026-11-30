@@ -26,7 +26,10 @@
 - Работа с API маркетплейсов, фиды товаров, Битрикс24.
 
 ### Изучаю сейчас
-Тест-дизайн, Postman, SQL, Git, pytest, Playwright.
+Основы тестирования, баг-репорты, Git.
+
+### В плане
+Тест-дизайн, Postman, SQL, Python, pytest, Playwright.
 
 ---
 
@@ -52,4 +55,7 @@ The tools above were built with Claude: the ideas, task definitions, prompts and
 - Marketplace APIs, product feeds, Bitrix24.
 
 ### Currently learning
-Test design, Postman, SQL, Git, pytest, Playwright.
+Testing fundamentals, bug reports, Git.
+
+### Planned
+Test design, Postman, SQL, Python, pytest, Playwright.
