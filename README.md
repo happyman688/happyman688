@@ -15,7 +15,7 @@
 | [Автоматизация продаж на маркетплейсах](https://github.com/happyman688/marketplace-automation-portfolio) | Три программы на Python: карточки Ozon, цены и остатки 50+ поставщиков, закупка. Презентация RU/EN | готово |
 | [QA: тестовая документация](https://github.com/happyman688/qa-test-documentation) | Баг-репорты и шаблоны; далее чек-листы и тест-кейсы | в работе |
 | QA: API-тесты | Postman, затем автотесты на Python | запланировано |
-| QA: UI-автотесты | Python + pytest + Playwright, CI | запланировано |
+| [QA: UI-автотесты (smoke)](https://github.com/happyman688/ecommerce-smoke-tests) | Playwright + pytest, Page Object, 135 проверок, мобильные устройства, отчёт, реестр дефектов. Написаны с помощью Claude | первая версия |
 
 ### Как я работаю с ИИ
 Программы из проекта выше сделаны с помощью Claude: идеи, постановка задач, промпты и тестирование на рабочих данных мои. Сейчас я учу Python и тестирование, чтобы понимать и писать такой код самостоятельно.
@@ -44,7 +44,7 @@
 | [Marketplace sales automation](https://github.com/happyman688/marketplace-automation-portfolio) | Three Python tools: Ozon listings, supplier prices and stock for 50+ suppliers, restocking. Presentation RU/EN | done |
 | [QA: test documentation](https://github.com/happyman688/qa-test-documentation) | Bug reports and templates; checklists and test cases next | in progress |
 | QA: API tests | Postman, then Python automation | planned |
-| QA: UI automation | Python + pytest + Playwright, CI | planned |
+| [QA: UI automation (smoke)](https://github.com/happyman688/ecommerce-smoke-tests) | Playwright + pytest, Page Object, 135 checks, mobile devices, report, defect register. Written with Claude | first version |
 
 ### How I work with AI
 The tools above were built with Claude: the ideas, task definitions, prompts and testing on real data are mine. I am now learning Python and testing so I can read and write such code myself.
